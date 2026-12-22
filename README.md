@@ -4,12 +4,12 @@
 
 TSP detects changes associated with user-specified text queries in a pair of aligned remote sensing images.
 
-本仓库提供开放词汇遥感变化检测方法 TSP 的最终版本 **`V3J_both_context`**。
+本仓库提供开放词汇遥感变化检测方法 TSP。
 输入两张配准的双时相影像和用户指定的文本查询，输出每个查询对应的独立变化掩膜。
 
-模型包含 DINOv3 空间分支、冻结的 NL1/ND2 专家、三轮递减与吸收式接受验证器、上下文选择门。各数据集使用相同验证器、门控和阈值。
+模型包含 DINOv3 空间分支、三轮递减与吸收式接受验证器、上下文选择门。各数据集使用相同验证器、门控和阈值。
 
-**权重需另行准备。** Git 仓库包含源码、配置和校验清单。完整推理需要 10 个权重或投影文件，其中 5 个训练头和 1 个投影矩阵需向作者获取。详见 [权重说明](weights/README.md)。
+**权重需另行准备。** Git 仓库包含源码、配置和校验清单。完整推理需要的权重或投影文件，作者会于论文发表后放出。
 
 ## 文件导航
 
@@ -21,7 +21,6 @@ TSP detects changes associated with user-specified text queries in a pair of ali
 | `weights/` | 仅最终系统所需的 10 个权重/投影文件；Git 只收录清单 |
 | `external/` | 固定版本的第三方依赖；Git 只收录清单和说明 |
 | `patches/` | 对依赖的运行兼容和路径配置补丁 |
-| `results/` | 最终版本五数据集指标、逐查询计数和整理验证记录 |
 | `docs/` | 方法、监督资源、评估协议、训练说明和发布说明 |
 
 ## 安装与检查
@@ -71,21 +70,6 @@ python scripts/infer.py --evidence outputs/custom_query/evidence.pt --queries ex
 
 缓存结构、GT 定义和评估命令见 [EVALUATION.md](docs/EVALUATION.md)。继续训练和门控重训见 [TRAINING.md](docs/TRAINING.md)。
 
-## 该版本的归档指标
-
-以下是一套完整版本的既有全量测试结果，未按数据集拼接历史最高分。
-
-| 数据集 | 测试样本 | 主指标 | 数值（%） |
-|---|---:|---|---:|
-| SECOND | 1694 | query mIoU | 40.5898 |
-| SC-SCD | 322 | query mIoU | 26.2248 |
-| LEVIR-CD | 512 | 前景 F1 | 89.8486 |
-| DSIFN | 48 | 前景 F1 | 68.1281 |
-| WHU-CD | 660 | 前景 F1 | 87.6816 |
-
-完整 IoU/F1/Precision/Recall 与 TP/FP/FN 见 [results/final_metrics.json](results/final_metrics.json) 和 [results/per_query_metrics.csv](results/per_query_metrics.csv)。标签预算、目标域适配和可比条件见 [MODEL_CARD.md](docs/MODEL_CARD.md)。该版本使用监督训练，不应描述为 training-free 或全系统 zero-shot。
-
-本次整理已验证：五个数据集各一个真实样本的预测与归档逐像素一致；一次原图＋文本端到端推理的全部证据与旧代码完全一致；10 项单元检查通过。**本次没有重跑五数据集全量评估，也没有重新训练。**
 
 ## 发布范围
 
