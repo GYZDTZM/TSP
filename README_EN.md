@@ -1,6 +1,6 @@
 # TSP: Temporal Semantic Pruning
 
-This research package contains only the final **V3J_both_context** system: DINOv3 spatial evidence, frozen NL1/ND2 binary experts, a three-round recurrent verifier with monotonic pruning and absorbing acceptance, and a context selection gate.
+This research package contains method TSP.
 
 ## Quick start
 
@@ -33,11 +33,5 @@ To replay the saved evidence on CPU, run the following command.
 ```bash
 python scripts/infer.py --evidence outputs/example/evidence.pt --queries examples/queries.json --device cpu --output outputs/replay
 ```
-
-See the [evaluation protocol](docs/EVALUATION.md) and [training guide](docs/TRAINING.md) for the ground-truth format, verifier fine-tuning and gate training.
-
-The archived full-test scores are SECOND query mIoU **40.5898%**, SC-SCD query mIoU **26.2248%**, LEVIR-CD F1 **89.8486%**, DSIFN F1 **68.1281%**, and WHU-CD F1 **87.6816%**. These all use the same final verifier and gate; they are not per-dataset historical maxima. See `results/` for counts and per-query scores.
-
-The system uses source binary/semantic supervision and LEVIR/DSIFN binary supervision. It is not training-free. Release validation reproduced five cached samples exactly and one raw-image pair exactly against the original implementation; no full benchmark or training run was repeated during packaging.
 
 The CACH head and foundation runtime retain their original attribution. No blanket open-source license is assigned by this packaging operation; see `THIRD_PARTY_NOTICES.md` and `docs/RELEASE.md` before redistributing third-party assets.
