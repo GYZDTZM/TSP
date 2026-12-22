@@ -1,0 +1,85 @@
+{
+  "model_id": "V3J_both_context",
+  "weights": [
+    {
+      "file": "verifier.pt",
+      "role": "TSP recurrent verifier",
+      "bytes": 439260,
+      "sha256": "19b6b574095b8188f113a75eadf8235d3d372bc33ab4308548cd9091b30a62e1",
+      "original_checkpoint_sha256": "8f8aab03a59b9e19f41e4814cbd1a531d92b5a6df8dc9fa17107d5dce51a8e46",
+      "format": "state_dict"
+    },
+    {
+      "file": "context_gate.pt",
+      "role": "TSP context selection gate",
+      "bytes": 31356,
+      "sha256": "257458a252f1337e9ba9c03a3fe40b8e6f5b2c8ac8499fae9a2109b154514027",
+      "original_checkpoint_sha256": "ce123c675b3e887e468cefa31a0fd8412559cccbf9a49024517e8dc238b6b232",
+      "format": "state_dict"
+    },
+    {
+      "file": "cach_dinov3.pt",
+      "role": "DINOv3 CACH spatial head",
+      "bytes": 16024138,
+      "sha256": "3616e70883b6ed3332819498af85c9df4e759b5e6d433a7f6d14f140390ddc3b",
+      "original_checkpoint_sha256": "07fa675dab6979b7dad4ab552014285dc6468bf7011e8e9afa9ec0bc0b32e4d4",
+      "format": "state_dict"
+    },
+    {
+      "file": "expert_levir.pt",
+      "role": "Frozen NL1 expert",
+      "bytes": 16027794,
+      "sha256": "cd8309fd562a33b7b4c9f333f0aa6e8f11af3f315d7abf4063de07a0dffe344e",
+      "original_checkpoint_sha256": "31638e8f673a8232181bb0faac59c916edb8c4e2ab06f9ccf63d82ef36c4e6d9",
+      "format": "state_dict"
+    },
+    {
+      "file": "expert_dsifn.pt",
+      "role": "Frozen clean ND2 expert",
+      "bytes": 16027794,
+      "sha256": "1c427342581f9c1352bff235d8e930aab6512e5f223c384802d50a8630ca1668",
+      "original_checkpoint_sha256": "6dc6c94817a958afc614a80b2a3f33efc02c30957e67c042ed0a61691d7e1c39",
+      "format": "state_dict"
+    },
+    {
+      "file": "sam_projection.pt",
+      "role": "Fixed SAM3 projection",
+      "bytes": 66731,
+      "sha256": "de61b0c5b5e8e4e1ec131a304184c7177a91ae4de1f5a24e9319ab292742ec61",
+      "original_checkpoint_sha256": "de61b0c5b5e8e4e1ec131a304184c7177a91ae4de1f5a24e9319ab292742ec61",
+      "format": "original"
+    },
+    {
+      "file": "dinov3.safetensors",
+      "role": "DINOv3 ViT-B/16 LVD1689M",
+      "bytes": 342579728,
+      "sha256": "1f9ed8a2378d65e24bb710ba522ac9fa7be4e036d7aefb4384ce022833926332",
+      "original_checkpoint_sha256": "1f9ed8a2378d65e24bb710ba522ac9fa7be4e036d7aefb4384ce022833926332",
+      "format": "original"
+    },
+    {
+      "file": "dinov2.pth",
+      "role": "DINOv2 ViT-B/14",
+      "bytes": 346378731,
+      "sha256": "0b8b82f85de91b424aded121c7e1dcc2b7bc6d0adeea651bf73a13307fad8c73",
+      "original_checkpoint_sha256": "0b8b82f85de91b424aded121c7e1dcc2b7bc6d0adeea651bf73a13307fad8c73",
+      "format": "original"
+    },
+    {
+      "file": "sam3.pt",
+      "role": "SAM3",
+      "bytes": 3450062241,
+      "sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+      "original_checkpoint_sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+      "format": "original"
+    },
+    {
+      "file": "remoteclip.pt",
+      "role": "RemoteCLIP ViT-B/32",
+      "bytes": 605208421,
+      "sha256": "60014e395d930a3f2963d1d89c8522bf4ad56775571e4356e866864789af85c4",
+      "original_checkpoint_sha256": "60014e395d930a3f2963d1d89c8522bf4ad56775571e4356e866864789af85c4",
+      "format": "original"
+    }
+  ]
+}

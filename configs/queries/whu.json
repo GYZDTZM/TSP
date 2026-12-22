@@ -1,0 +1,35 @@
+{
+  "queries": [
+    {
+      "id": "building",
+      "sam_words": [
+        "building",
+        "roof",
+        "house"
+      ],
+      "remote_words": [
+        "buildings",
+        "rooftops",
+        "houses"
+      ]
+    }
+  ],
+  "auxiliary": [
+    [
+      "road",
+      "paved road"
+    ],
+    [
+      "shadow",
+      "cast shadow"
+    ],
+    [
+      "cloud",
+      "cloud cover"
+    ],
+    [
+      "snow",
+      "snow cover"
+    ]
+  ]
+}

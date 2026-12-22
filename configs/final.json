@@ -1,0 +1,13 @@
+{
+  "model_id": "V3J_both_context",
+  "verifier_threshold": 0.65,
+  "gate_threshold": 0.2,
+  "support_spatial": 0.02,
+  "support_semantic": 0.05,
+  "direct_spatial": 0.5,
+  "direct_semantic": 0.5,
+  "image_size": 512,
+  "rounds": 3,
+  "verifier_epoch": 16,
+  "gate_epoch": 9
+}

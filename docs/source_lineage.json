@@ -1,0 +1,61 @@
+{
+  "legacy_sources": [
+    {
+      "file": "tsp_adaptive_survival.py",
+      "sha256": "b0750fedcd44ea3cedc570e172e57c49fc17c945c16a2d0ca9424c6d82a9a2e5"
+    },
+    {
+      "file": "tsp_integrated_survival.py",
+      "sha256": "9a3dafed6000870229cbcfbc4f4222e6128c831ab11920eef77d822c200cdecc"
+    },
+    {
+      "file": "tsp_controlled_verifier_20261027.py",
+      "sha256": "1451fbdd8e42bc7e4669bb1e0eb5802c6d226baa3b0d5327f537dfe1fa579147"
+    },
+    {
+      "file": "tsp_base_evidence_gate.py",
+      "sha256": "7d6a4c6468fac6a1c52c41056f9f47aacff2c1f291beea0b5cd18c460b1a90bb"
+    },
+    {
+      "file": "tsp_query_separable.py",
+      "sha256": "6d7a36da52009b5bb678c0cdd66cae6751c844e44a46e6d260b38b7054cf735a"
+    },
+    {
+      "file": "tsp_native_decoder.py",
+      "sha256": "41047cc2533278a3fc61023b03744c831da9b372067a36a57e0437828ce4b73c"
+    },
+    {
+      "file": "tsp_dinov3_backbone_20261115.py",
+      "sha256": "4d687025fdc08d8e44110587ccb4bebc184001210c794f8a537b9703e488b89f"
+    },
+    {
+      "file": "run_tsp_dinov3_experts_20261116.py",
+      "sha256": "276b37aaddaec2fbabcce75c166a84e74610f198bc8dbab404b95124ac8a09ed"
+    },
+    {
+      "file": "run_tsp_dinov3_upgrade_20261115.py",
+      "sha256": "fa78b8bcc24e84f9c61e144b3250fe98bc5f5bfc14a3d917eff6013895ec9dea"
+    },
+    {
+      "file": "infer_tsp_clean_open_queries.py",
+      "sha256": "db485293dd0b74a9fcc0a6315367a391b297670a42de2b6406449d615ae92501"
+    },
+    {
+      "file": "infer_tsp_open_queries.py",
+      "sha256": "1fbfc688a065defbf40707a17130ae5f2fe89f8f740fe7557899adbf801000d0"
+    },
+    {
+      "file": "run_tsp_integrated_clean_v1.py",
+      "sha256": "7ab033ce90936979203da35a00ea7c55fce4e4b66ba5fba9776607ba70682329"
+    },
+    {
+      "file": "run_tsp_unified_source_v1.py",
+      "sha256": "adfece67a201053acd875932945f2388e883a09678bbdc6b2c2b1adf2e22ec13"
+    },
+    {
+      "file": "run_tsp_priority_alignment_v1.py",
+      "sha256": "2a49b07feb0d9680339ce8b5d31e4570025ce7c42cbe7759163ad4cc69f5054f"
+    }
+  ],
+  "extraction": "Final numerical definitions retained; paths and CLI rewritten; original source stays in the research workspace."
+}

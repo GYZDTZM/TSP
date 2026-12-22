@@ -1,0 +1,95 @@
+{
+  "queries": [
+    {
+      "id": "grass",
+      "sam_words": [
+        "grass",
+        "cropland"
+      ],
+      "remote_words": [
+        "grass",
+        "grassland",
+        "cropland"
+      ]
+    },
+    {
+      "id": "ground",
+      "sam_words": [
+        "bareland",
+        "barren",
+        "ground"
+      ],
+      "remote_words": [
+        "bare ground",
+        "bare soil",
+        "barren land"
+      ]
+    },
+    {
+      "id": "tree",
+      "sam_words": [
+        "tree",
+        "forest"
+      ],
+      "remote_words": [
+        "trees",
+        "forest",
+        "woodland"
+      ]
+    },
+    {
+      "id": "water",
+      "sam_words": [
+        "water",
+        "river"
+      ],
+      "remote_words": [
+        "water",
+        "river",
+        "lake"
+      ]
+    },
+    {
+      "id": "building",
+      "sam_words": [
+        "building",
+        "roof",
+        "house"
+      ],
+      "remote_words": [
+        "buildings",
+        "rooftops",
+        "houses"
+      ]
+    },
+    {
+      "id": "playground",
+      "sam_words": [
+        "sports field"
+      ],
+      "remote_words": [
+        "sports field",
+        "playground",
+        "tennis court"
+      ]
+    }
+  ],
+  "auxiliary": [
+    [
+      "road",
+      "paved road"
+    ],
+    [
+      "shadow",
+      "cast shadow"
+    ],
+    [
+      "cloud",
+      "cloud cover"
+    ],
+    [
+      "snow",
+      "snow cover"
+    ]
+  ]
+}

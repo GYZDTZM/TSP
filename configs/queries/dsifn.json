@@ -1,0 +1,42 @@
+{
+  "queries": [
+    {
+      "id": "DSIFN_upstream_target1",
+      "sam_words": [
+        "building",
+        "roof",
+        "house",
+        "garden",
+        "playground",
+        "construction",
+        "apartment",
+        "residential",
+        "materials"
+      ],
+      "remote_words": [
+        "building",
+        "roof",
+        "house",
+        "garden",
+        "playground",
+        "construction",
+        "apartment",
+        "residential",
+        "materials"
+      ]
+    }
+  ],
+  "auxiliary": [
+    [
+      "background"
+    ],
+    [
+      "tree",
+      "forest"
+    ],
+    [
+      "water",
+      "river"
+    ]
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "model_id": "V3J_both_context",
+  "units": "fraction; percentage = 100 * fraction",
+  "new_full_evaluation": false,
+  "rows": [
+    {
+      "dataset": "SECOND",
+      "split": "test",
+      "samples": 1694,
+      "query_ids": [
+        "grass",
+        "ground",
+        "tree",
+        "water",
+        "building",
+        "playground"
+      ],
+      "per_query": [
+        {
+          "TP": 20724280,
+          "FP": 20074264,
+          "FN": 19771860,
+          "F1": 0.5098557243915236,
+          "IoU": 0.3421519196074703,
+          "precision": 0.5079661666357506,
+          "recall": 0.5117593923766561
+        },
+        {
+          "TP": 43498766,
+          "FP": 29239711,
+          "FN": 23184165,
+          "F1": 0.6239897677693802,
+          "IoU": 0.4534775637226506,
+          "precision": 0.5980159029175164,
+          "recall": 0.6523223461788145
+        },
+        {
+          "TP": 4903735,
+          "FP": 8715220,
+          "FN": 5693678,
+          "F1": 0.4049934325411639,
+          "IoU": 0.25391333227323276,
+          "precision": 0.360066906748719,
+          "recall": 0.4627294416099476
+        },
+        {
+          "TP": 1083206,
+          "FP": 940170,
+          "FN": 1131825,
+          "F1": 0.5111382649188716,
+          "IoU": 0.3433080808480981,
+          "precision": 0.5353458773851227,
+          "recall": 0.4890252100309206
+        },
+        {
+          "TP": 40012945,
+          "FP": 9112876,
+          "FN": 13263360,
+          "F1": 0.7814866070261081,
+          "IoU": 0.6413442901262,
+          "precision": 0.8144992630250393,
+          "recall": 0.7510457979396281
+        },
+        {
+          "TP": 771616,
+          "FP": 802738,
+          "FN": 348955,
+          "F1": 0.5726437655964451,
+          "IoU": 0.40119190416100586,
+          "precision": 0.4901159459689498,
+          "recall": 0.6885917982885511
+        }
+      ],
+      "query_mIoU": 0.405897848456443,
+      "query_mF1": 0.5673512603739155,
+      "source_summary_sha256": "87440d60400be95f43ce1c1f41aeeb6b882f1560ca846e6a622886c435ffd924",
+      "source_summary": "tsp_dinov3_experts_20261116/target/second/results/summary.json"
+    },
+    {
+      "dataset": "SCSCD",
+      "split": "test",
+      "samples": 322,
+      "query_ids": [
+        "bareland",
+        "water",
+        "building",
+        "structure",
+        "farmland",
+        "vegetation",
+        "road"
+      ],
+      "per_query": [
+        {
+          "TP": 3937783,
+          "FP": 4009410,
+          "FN": 4275524,
+          "F1": 0.48733430277528544,
+          "IoU": 0.32216920345942723,
+          "precision": 0.4954935660930847,
+          "recall": 0.47943940242340877
+        },
+        {
+          "TP": 696175,
+          "FP": 294325,
+          "FN": 303793,
+          "F1": 0.6995088592230571,
+          "IoU": 0.5378805262795983,
+          "precision": 0.7028520949015649,
+          "recall": 0.696197278312906
+        },
+        {
+          "TP": 1861021,
+          "FP": 1618344,
+          "FN": 1361875,
+          "F1": 0.5553412497663102,
+          "IoU": 0.3844099858713883,
+          "precision": 0.5348737485144559,
+          "recall": 0.5774374972074805
+        },
+        {
+          "TP": 269624,
+          "FP": 2792631,
+          "FN": 2663305,
+          "F1": 0.08994686401618365,
+          "IoU": 0.0470912888870259,
+          "precision": 0.08804753359860626,
+          "recall": 0.09192994443438623
+        },
+        {
+          "TP": 759475,
+          "FP": 5416515,
+          "FN": 1847076,
+          "F1": 0.172951085568516,
+          "IoU": 0.09466144239621112,
+          "precision": 0.12297218745496673,
+          "recall": 0.291371624802277
+        },
+        {
+          "TP": 2921702,
+          "FP": 2050656,
+          "FN": 5586461,
+          "F1": 0.4334701900616452,
+          "IoU": 0.2767072719022838,
+          "precision": 0.5875888260660234,
+          "recall": 0.3433998619913605
+        },
+        {
+          "TP": 240488,
+          "FP": 831987,
+          "FN": 319092,
+          "F1": 0.29470575440165925,
+          "IoU": 0.1728181251783062,
+          "precision": 0.22423646238840067,
+          "recall": 0.4297651810286286
+        }
+      ],
+      "query_mIoU": 0.26224826342489155,
+      "query_mF1": 0.39046547225895095,
+      "source_summary_sha256": "e03162501f04e5d4fdd5c3f5d2b6e1ec8f075ccbca81e1716b0c24ed59f07d9e",
+      "source_summary": "tsp_dinov3_experts_20261116/target/scscd/results/summary.json"
+    },
+    {
+      "dataset": "LEVIR",
+      "split": "test",
+      "samples": 512,
+      "query_ids": [
+        "building"
+      ],
+      "per_query": [
+        {
+          "TP": 6117050,
+          "FP": 661958,
+          "FN": 720285,
+          "F1": 0.8984864732035613,
+          "IoU": 0.8156835584367753,
+          "precision": 0.902351789524367,
+          "recall": 0.8946541305932794
+        }
+      ],
+      "query_mIoU": 0.8156835584367753,
+      "query_mF1": 0.8984864732035613,
+      "source_summary_sha256": "3aca1d8222a610159edf1978048b22888ca8ccdb02047f172ec0766de8b81e5e",
+      "source_summary": "tsp_dinov3_experts_20261116/target/levir/results/summary.json"
+    },
+    {
+      "dataset": "DSIFN",
+      "split": "test",
+      "samples": 48,
+      "query_ids": [
+        "composite target query"
+      ],
+      "per_query": [
+        {
+          "TP": 1658511,
+          "FP": 1072177,
+          "FN": 479599,
+          "F1": 0.6812814990476089,
+          "IoU": 0.5166239030965144,
+          "precision": 0.6073601231631003,
+          "recall": 0.7756902123838343
+        }
+      ],
+      "query_mIoU": 0.5166239030965144,
+      "query_mF1": 0.6812814990476089,
+      "source_summary_sha256": "70465a9f6952a855d5f014e6ab604bef0e59f957359fa112541c06a67bbe65ea",
+      "source_summary": "tsp_dinov3_experts_20261116/target/dsifn/results/summary.json"
+    },
+    {
+      "dataset": "WHU",
+      "split": "test",
+      "samples": 660,
+      "query_ids": [
+        "building"
+      ],
+      "per_query": [
+        {
+          "TP": 5639215,
+          "FP": 836001,
+          "FN": 748509,
+          "F1": 0.876815875686274,
+          "IoU": 0.780651948959851,
+          "precision": 0.8708921833650028,
+          "recall": 0.8828207042132691
+        }
+      ],
+      "query_mIoU": 0.780651948959851,
+      "query_mF1": 0.876815875686274,
+      "source_summary_sha256": "3c9936faed2846f55cf4528ca4c320dd63d82f7bc0a89e9439ca121f33458b68",
+      "source_summary": "tsp_dinov3_experts_20261116/target/whu/results/summary.json"
+    }
+  ]
+}
